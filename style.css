@@ -1,27 +1,40 @@
-/* Reset and base styles */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #e3f2fd;
-    /* Fondo de color azul suave */
-    color: #333;
+    /* Azul suave */
     display: flex;
+    flex-direction: column;
+    /* Stack elements vertically */
     justify-content: center;
     align-items: center;
     height: 100vh;
-}
-
-.container {
-    text-align: center;
+    margin: 0;
+    font-family: sans-serif;
 }
 
 h1 {
-    font-weight: 600;
-    color: #1565c0;
-    /* Un azul un poco más oscuro para el texto */
+    color: #1a237e;
+    /* Azul oscuro para el texto */
+    margin-bottom: 20px;
+    /* Space between title and button */
+}
+
+button {
+    background-color: #4CAF50;
+    /* Green */
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    /* Rounded corners */
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+    /* Darker green on hover */
 }

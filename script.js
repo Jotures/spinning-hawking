@@ -1,18 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const button = document.querySelector('.btn');
-    const body = document.body;
-
-    function getRandomColor() {
-        const letters = '0123456789ABCDEF';
-        let color = '#';
-        for (let i = 0; i < 6; i++) {
-            color += letters[Math.floor(Math.random() * 16)];
-        }
-        return color;
-    }
-
+    const button = document.getElementById('alertButton');
     button.addEventListener('click', () => {
-        const randomColor = getRandomColor();
-        body.style.backgroundColor = randomColor;
+        alert('¡Has activado tu primer evento con Antigravity!');
     });
 });
